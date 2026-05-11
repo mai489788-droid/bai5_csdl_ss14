@@ -1,0 +1,199 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="nXuXCKZQ6E6DZgXR8HWl">
+    <mxGraphModel dx="1858" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-3" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GPMyR4xsLj6KXkZ0c5M0-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Strart" vertex="1">
+          <mxGeometry height="80" width="120" x="320" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-5" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GPMyR4xsLj6KXkZ0c5M0-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Kiểm tra bệnh nhân có giường chưa ?" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="340" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-14" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Rollback" vertex="1">
+          <mxGeometry height="50" width="110" x="170" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-17" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GPMyR4xsLj6KXkZ0c5M0-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Kiểm tra khoa&amp;nbsp;&lt;br&gt;tồn tại?" vertex="1">
+          <mxGeometry height="50" width="110" x="480" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-9" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-4" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="360" />
+            </Array>
+            <mxPoint x="370" y="490" as="sourcePoint" />
+            <mxPoint x="420" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-10" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-4" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="535" y="360" />
+            </Array>
+            <mxPoint x="592.5" y="360" as="sourcePoint" />
+            <mxPoint x="477.5" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Có" vertex="1">
+          <mxGeometry height="30" width="60" x="240" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Không" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Thông báo&amp;nbsp;&lt;br&gt;&quot;Từ chối : Bệnh nhân &lt;br&gt;đang lưu trú&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="165" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-24" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Rollback" vertex="1">
+          <mxGeometry height="50" width="110" x="360" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-16" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="495" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-26" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GPMyR4xsLj6KXkZ0c5M0-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Gọi Procedure phụ&lt;br&gt;tìm giường trống" vertex="1">
+          <mxGeometry height="50" width="110" x="610" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-19" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-16" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="415" y="580" />
+            </Array>
+            <mxPoint x="495" y="580" as="sourcePoint" />
+            <mxPoint x="380" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-20" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-16" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="580" />
+            </Array>
+            <mxPoint x="610" y="580" as="sourcePoint" />
+            <mxPoint x="685" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Báo lỗi&amp;nbsp;&lt;br&gt;&quot;Từ chối : Khoa &lt;br&gt;không tồn tại&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="355" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-25" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="625" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Không" vertex="1">
+          <mxGeometry height="30" width="60" x="400" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Có" vertex="1">
+          <mxGeometry height="30" width="60" x="600" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-37" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GPMyR4xsLj6KXkZ0c5M0-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Rollback" vertex="1">
+          <mxGeometry height="50" width="110" x="515" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-30" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-25" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="820" />
+            </Array>
+            <mxPoint x="620" y="830" as="sourcePoint" />
+            <mxPoint x="540" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Không" vertex="1">
+          <mxGeometry height="30" width="60" x="540" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-41" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GPMyR4xsLj6KXkZ0c5M0-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Tạo lịch khám" vertex="1">
+          <mxGeometry height="50" width="110" x="750" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-33" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-25" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="805" y="820" />
+            </Array>
+            <mxPoint x="800" y="920" as="sourcePoint" />
+            <mxPoint x="850" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Có" vertex="1">
+          <mxGeometry height="30" width="60" x="760" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Báo lỗi&amp;nbsp;&lt;br&gt;&quot;Từ chối : Khoa &lt;br&gt;Hiện đã hết giường&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-42" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GPMyR4xsLj6KXkZ0c5M0-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Gán giường" vertex="1">
+          <mxGeometry height="50" width="110" x="750" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-43" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="GPMyR4xsLj6KXkZ0c5M0-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Commit" vertex="1">
+          <mxGeometry height="50" width="110" x="750" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Trả thành công&lt;br&gt;&quot;Nhập viện thành công&quot;" vertex="1">
+          <mxGeometry height="50" width="110" x="750" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-44" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="End" vertex="1">
+          <mxGeometry height="80" width="120" x="355" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-45" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-13" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="1360" />
+            </Array>
+            <mxPoint x="510" y="1010" as="sourcePoint" />
+            <mxPoint x="560" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-46" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-22" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="570" y="1010" as="sourcePoint" />
+            <mxPoint x="620" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-47" edge="1" parent="1" source="GPMyR4xsLj6KXkZ0c5M0-35" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="1360" />
+            </Array>
+            <mxPoint x="570" y="1030" as="sourcePoint" />
+            <mxPoint x="620" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GPMyR4xsLj6KXkZ0c5M0-49" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="GPMyR4xsLj6KXkZ0c5M0-40" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="805" y="1360" />
+            </Array>
+            <mxPoint x="570" y="1360" as="sourcePoint" />
+            <mxPoint x="810" y="1630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
